@@ -1,6 +1,9 @@
 
 # ── GSD baseline (auto-generated) ──
-.gsd
+# .gsd is tracked — GSD artifacts committed to repo
+.gsd/worktrees/
+.gsd/browser-state/
+.gsd/browser-baselines/
 .DS_Store
 Thumbs.db
 *.swp
